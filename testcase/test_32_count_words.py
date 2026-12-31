@@ -15,3 +15,8 @@ module = importlib.import_module("32_count_words")
 ])
 def test_count_words(sentence, expected):
     assert module.count_words(sentence) == expected
+
+
+def test_separate_words_across_mixed_line_endings():
+    text = " one\r\ntwo\tthree  "
+    assert module.count_words(text) == 3
