@@ -16,3 +16,9 @@ module = importlib.import_module("37_rotate_string")
 ])
 def test_rotate_string(text, k, expected):
     assert module.rotate_string(text, k) == expected
+
+
+def test_undo_a_large_negative_rotation():
+    text = "abcd!"
+    rotated = module.rotate_string(text, -17)
+    assert module.rotate_string(rotated, 17) == text

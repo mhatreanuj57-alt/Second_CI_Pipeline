@@ -22,3 +22,8 @@ def test_transpose_matrix(matrix, expected):
 def test_transpose_rejects_unequal_row_lengths():
     with pytest.raises(ValueError, match="same length"):
         module.transpose_matrix([[1, 2], [3]])
+
+
+def test_transpose_a_rectangular_matrix_twice():
+    rows = [[1, 2, 3], [4, 5, 6]]
+    assert module.transpose_matrix(module.transpose_matrix(rows)) == rows

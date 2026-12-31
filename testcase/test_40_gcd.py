@@ -18,3 +18,8 @@ module = importlib.import_module("40_gcd")
 ])
 def test_gcd(a, b, expected):
     assert module.gcd(a, b) == expected
+
+
+def test_factor_a_large_common_divisor():
+    factor = 2**60
+    assert module.gcd(13 * factor, 17 * factor) == factor

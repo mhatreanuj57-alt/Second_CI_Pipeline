@@ -16,3 +16,8 @@ module = importlib.import_module("36_most_frequent")
 ])
 def test_most_frequent(items, expected):
     assert module.most_frequent(items) == expected
+
+
+def test_break_frequency_ties_by_encounter_order():
+    items = ["z", "a", "a", "z"]
+    assert module.most_frequent(items) == "z"
