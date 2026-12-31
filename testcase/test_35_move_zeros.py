@@ -16,3 +16,9 @@ def test_move_zeros(numbers, expected):
     original = numbers.copy()
     assert module.move_zeros(numbers) == expected
     assert numbers == original
+
+
+def test_keep_input_unchanged_when_moving_zeros():
+    values = [0, -2, 0, 4]
+    result = module.move_zeros(values)
+    assert result == [-2, 4, 0, 0] and values == [0, -2, 0, 4]
