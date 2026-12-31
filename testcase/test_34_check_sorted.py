@@ -16,3 +16,8 @@ module = importlib.import_module("34_check_sorted")
 ])
 def test_is_sorted(numbers, expected):
     assert module.is_sorted(numbers) is expected
+
+
+def test_handle_repeated_values_around_a_descent():
+    values = [-3, -3, -4, -4]
+    assert not module.is_sorted(values)
