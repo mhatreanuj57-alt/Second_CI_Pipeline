@@ -14,3 +14,8 @@ module = importlib.import_module("31_pangram")
 ])
 def test_is_pangram(text, expected):
     assert module.is_pangram(text) is expected
+
+
+def test_accept_a_reversed_mixed_case_alphabet():
+    text = "ZYXWVUTSRQPONmlkjihgfedcba"
+    assert module.is_pangram(text)
