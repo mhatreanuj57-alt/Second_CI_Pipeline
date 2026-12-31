@@ -16,3 +16,10 @@ module = importlib.import_module("38_missing_number_xor")
 ])
 def test_missing_number_xor(numbers, expected):
     assert module.missing_number_xor(numbers) == expected
+
+
+def test_find_every_omission_in_a_reversed_range():
+    numbers = list(range(12, 0, -1))
+    for n in numbers:
+        assert module.missing_number_xor([x for x in numbers if x != n]) == n
+    assert module.missing_number_xor([]) == 1
